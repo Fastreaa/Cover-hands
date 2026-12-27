@@ -149,6 +149,5 @@ Se congela con la última imagen. Mete la cara en cada portada antes de colocar 
 
 - [MediaPipe TouchDesigner](https://github.com/torinmb/mediapipe-touchdesigner), de Torin Blankensmith y Dom Scott
 - [MediaPipe](https://developers.google.com/mediapipe), de Google
-- Idea inspirada en un reel de [@wxll.hx](https://www.instagram.com/wxll.hx/)
 
 Las portadas de álbumes pertenecen a sus respectivos artistas y sellos. Este es un proyecto personal, sin relación con ellos.
